@@ -10,7 +10,7 @@ BOT_TOKEN = os.environ["BOT_TOKEN"].strip()
 CHAT_ID = os.environ["CHAT_ID"].strip()
 
 def send_telegram(message):
-    api_url = f"https://telegram.org{BOT_TOKEN}/sendMessage"
+    api_url = f"https://api.telegram.org/bot{BOT_TOKEN}/sendMessage"
     resp = requests.post(api_url, json={"chat_id": CHAT_ID, "text": message})
     resp.raise_for_status()
 

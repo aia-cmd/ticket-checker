@@ -1,9 +1,6 @@
 name: Check Tickets
 
 on:
-  schedule:
-    # Запуск каждые 15 минут в нестандартные минуты (меньше очередь на GitHub)
-    - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
 
 jobs:
